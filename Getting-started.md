@@ -1,6 +1,7 @@
 ### As dependency
 
-Project is hosted on maven-central, therefore no need to import specific 
+Project is hosted on maven-central, therefore no need to import specific repository.\
+Just make sure that you have `mavenCentral()` in your repositories list under Gradle.
 
 Maven
 ```xml
